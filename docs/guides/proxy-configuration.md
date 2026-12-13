@@ -438,6 +438,16 @@ await reader.close();
 6. **Monitor bandwidth** - Residential proxies charge by GB
 7. **Test before deploying** - Verify proxies work with target site
 
+### Environment-Based Sticky Residential URL
+
+You can pass sticky-session flags directly in `PROXY_URL` (`examples/basic/residential-url.ts`)
+without hardcoding provider credentials:
+
+```bash
+PROXY_URL="http://USER-zone-custom-country-us-session-r01-sessTime-10:PASS@proxy.proxy302.com:2222" \
+  npx tsx basic/residential-url.ts
+```
+
 ## Cost Considerations
 
 | Proxy Type | Typical Cost | Best For |
